@@ -10,11 +10,12 @@ The public website for Elemental Research Lab, a research group exploring world 
 - `directions.html` — four core research directions
 - `research.html` — working papers and draft requests
 - `people.html` — contributors
+- `join.html` — call for contributors and how to join on Discord
 - `contact.html` — lab email
 - `clean.css` and `site.js` — shared styling and small page utilities
 - `public/elemental-mark.svg` — Elemental mark asset
 
-All seven pages are Vite entry points and are published to GitHub Pages by `.github/workflows/deploy.yml`. The site uses one compact editorial layout across every page.
+All pages are Vite entry points and are published to GitHub Pages by `.github/workflows/deploy.yml`. The site uses one compact editorial layout across every page.
 
 ## Local development
 

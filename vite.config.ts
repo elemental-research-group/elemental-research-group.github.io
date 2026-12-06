@@ -16,6 +16,7 @@ export default defineConfig({
         research: path.resolve(__dirname, "research.html"),
         papers: path.resolve(__dirname, "papers.html"),
         people: path.resolve(__dirname, "people.html"),
+        join: path.resolve(__dirname, "join.html"),
         contact: path.resolve(__dirname, "contact.html"),
       },
     },
